@@ -152,7 +152,7 @@
   <h1>Privacy Policy</h1>
   <p>Faith Quest - 4 Pics 1 Bible Word</p>
   <p>For Android (Google Play) and iPhone &amp; iPad (Apple App Store)</p>
-  <div class="badge">Last Updated: December 16, 2026</div>
+  <div class="badge">Last Updated: December 27, 2026</div>
 </div>
 
 <div class="container">
@@ -189,7 +189,7 @@
   <div class="section" id="overview">
     <h2>1. Overview</h2>
     <p>Faith Quest ("we", "our", "us") is a free Bible word puzzle game for mobile devices. It is available for <strong>Android</strong> devices through the <strong>Google Play Store</strong> and for <strong>iPhone and iPad</strong> through the <strong>Apple App Store</strong>. This Privacy Policy explains what information is collected when you use Faith Quest on any of these devices, how that information is used, who it is shared with, and what choices and rights you have.</p>
-    <p>Faith Quest has <strong>no user accounts</strong>, does not ask for your name, email address or any other contact details, and we do not run any servers that receive information about you. Your game progress is stored only on your own device. The only information that leaves your device is collected by the advertising service and the app store described below.</p>
+    <p>Faith Quest has <strong>no user accounts</strong>, does not ask for your name, email address or any other contact details, and we do not run any servers that receive information about you. Your game progress is stored only on your own device. The only information that leaves your device is collected by the advertising service, the analytics service (iPhone and iPad only) and the app store described below.</p>
     <p>By downloading and using Faith Quest, you agree to the practices described in this Privacy Policy. If you do not agree with this policy, please do not use the app.</p>
     <p>This policy is designed to comply with applicable data protection laws, including the <strong>General Data Protection Regulation (GDPR)</strong> and UK GDPR, the <strong>California Consumer Privacy Act (CCPA/CPRA)</strong> and other US state privacy laws, South Africa's <strong>Protection of Personal Information Act (POPIA)</strong>, and the privacy requirements of Google Play and the Apple App Store.</p>
   </div>
@@ -208,7 +208,7 @@
       </tr>
       <tr>
         <td>Where is my game progress saved?</td>
-        <td>Only on your device. We never receive it.</td>
+        <td>Only on your device. On iPhone and iPad, some game events, such as finishing a level, are also sent to Google's analytics service. See Section 4.5.</td>
       </tr>
       <tr>
         <td>Does the app show ads?</td>
@@ -217,6 +217,14 @@
       <tr>
         <td>What does the ad service collect?</td>
         <td>A device advertising identifier, approximate location (from your IP address), device and app information, ad interaction data and diagnostic data. See Section 4.4.</td>
+      </tr>
+      <tr>
+        <td>Does the app use analytics?</td>
+        <td>On iPhone and iPad, yes: Google Analytics for Firebase, to measure installs and how the game is played. On Android, no. See Section 4.5.</td>
+      </tr>
+      <tr>
+        <td>Does the app send notifications?</td>
+        <td>Only reminders made on your own device, and only if you allow them. See Section 8.</td>
       </tr>
       <tr>
         <td>Can I say no to personalised ads?</td>
@@ -257,11 +265,11 @@
       <li>Health, fitness or financial information</li>
       <li>Payment card or bank details (purchases are handled entirely by Google Play, see Section 9)</li>
       <li>Your browsing or search history</li>
-      <li>Any information about your religious or other beliefs (playing a Bible game is not recorded or reported anywhere)</li>
+      <li>Any information about your religious or other beliefs (we never ask about your beliefs or try to work them out from your use of the game)</li>
     </ul>
 
     <h3>4.2 Information Stored Only on Your Device</h3>
-    <p>To save your game, Faith Quest stores the following information <strong>only on your device</strong>, using the standard local storage of your operating system (SharedPreferences on Android, and the app's private storage (UserDefaults) on iPhone and iPad). This information is never sent to us or to anyone else:</p>
+    <p>To save your game, Faith Quest stores the following information <strong>only on your device</strong>, using the standard local storage of your operating system (SharedPreferences on Android, and the app's private storage (UserDefaults) on iPhone and iPad). Your saved game is never sent to us or to anyone else. On iPhone and iPad, some game events are also reported to an analytics service, as described in Section 4.5:</p>
     <ul>
       <li>Level progress (current level and which levels you have completed)</li>
       <li>In-game coin balance and hints used</li>
@@ -333,7 +341,30 @@
         <td>Deciding whether the store's rating prompt can be shown</td>
       </tr>
     </table>
-    <p>Faith Quest does not use any analytics service of its own, and the game engine's optional analytics and crash-reporting services are switched off.</p>
+
+    <h3>4.5 Analytics (iPhone and iPad only)</h3>
+    <p>From version 2.1.5, the iPhone and iPad version of Faith Quest uses <strong>Google Analytics for Firebase</strong>, a service that Google LLC runs for us. We use it to count installs, to measure whether our own advertisements for Faith Quest lead people to install and play it, and to understand how the game is played so that we can improve it. <strong>The Android version does not use it.</strong></p>
+    <p>It may collect:</p>
+    <ul>
+      <li><strong>game events:</strong> finishing the welcome screens, finishing or skipping a level (with its number), reaching 5, 10 and 25 finished levels, and watching a rewarded video;</li>
+      <li><strong>automatic events:</strong> the first time the app is opened, sessions and how long the app is used, app screens shown, updates of the app or of iOS, app errors, and activity on the ads in the app (such as an ad being shown or tapped);</li>
+      <li><strong>identifiers:</strong> a random identifier that Firebase creates for this installation of the app, Apple's Identifier for Vendors (IDFV) and, only if you tap “Allow” in Apple's tracking prompt, the Identifier for Advertisers (IDFA);</li>
+      <li><strong>device and app information,</strong> such as the device model, iOS version, language and app version;</li>
+      <li><strong>approximate location,</strong> such as your country or city, estimated from your IP address. It does not use GPS.</li>
+    </ul>
+    <h4>When analytics is on or off</h4>
+    <ul>
+      <li><strong>Where Google's consent form applies under European privacy law</strong> (the European Economic Area, the United Kingdom and Switzerland), analytics starts only if you agree in the form to information being stored and read on your device, and to Google as a partner. If you do not agree, analytics does not start and nothing is collected by it. You can change your choice later with <strong>Privacy settings</strong> on the main menu. If you withdraw your agreement there, analytics stops and the identifier Firebase created is reset.</li>
+      <li><strong>Everywhere else,</strong> analytics starts once Apple's tracking prompt has been dealt with. Choosing “Ask App Not to Track” keeps the IDFA from being used, but it does not switch analytics off. There is no separate analytics switch in the app; deleting the app stops all collection.</li>
+    </ul>
+    <h4>What happens to this information</h4>
+    <ul>
+      <li>We see it as reports and statistics. It does not include your name or contact details, because the app never has them, and we do not try to find out who you are.</li>
+      <li>We may share events, such as an install or a level reached, with <strong>Google Ads</strong>, so that we can see which of our own advertisements work. We do not sell this information.</li>
+      <li>Google Analytics keeps information about individual installations and events for up to 14 months. Combined statistics may be kept for longer. Information shared with Google Ads is kept under Google's own policies.</li>
+    </ul>
+    <p>Learn more in <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p>
+    <p>The game engine's own optional analytics and crash-reporting services are switched off on all devices.</p>
   </div>
 
   <!-- 5. Advertising -->
@@ -359,7 +390,7 @@
     <h2>6. Consent and Your Advertising Choices</h2>
 
     <h3>6.1 Consent Form</h3>
-    <p>When you first open Faith Quest, the app uses <strong>Google's User Messaging Platform</strong> to check whether a consent form is required where you live (for example, in the European Economic Area, the United Kingdom, Switzerland and certain US states). If it is, a consent form is shown before any ads are requested, and you can accept, reject or choose which purposes and partners to allow. If you do not consent, ads may still be shown, but they will not be personalised.</p>
+    <p>When you first open Faith Quest, the app uses <strong>Google's User Messaging Platform</strong> to check whether a consent form is required where you live (for example, in the European Economic Area, the United Kingdom, Switzerland and certain US states). If it is, a consent form is shown before any ads are requested, and you can accept, reject or choose which purposes and partners to allow. If you do not consent, ads may still be shown, but they will not be personalised. On iPhone and iPad, your answer also decides whether analytics is used, as explained in Section 4.5.</p>
     <p>Where a privacy settings option is required, you can change your choice at any time by tapping <strong>Privacy settings</strong> on the app's main menu.</p>
 
     <h3>6.2 Device Settings</h3>
@@ -375,8 +406,8 @@
     <h2>7. App Tracking Transparency (iPhone and iPad)</h2>
     <p>On iPhone and iPad, Apple requires apps to ask your permission before "tracking" you, which means linking information from this app with information from other companies' apps and websites for advertising or measurement. Faith Quest asks for this permission once, using Apple's standard <strong>"Allow Faith Quest to track your activity across other companies' apps and websites?"</strong> prompt, which explains: <em>"Faith Quest is free thanks to ads. Allowing tracking lets us show you ads that are more relevant to you."</em></p>
     <ul>
-      <li>If you choose <strong>Allow</strong>, Google AdMob may use your device's advertising identifier (IDFA) to show personalised ads.</li>
-      <li>If you choose <strong>Ask App Not to Track</strong>, the advertising identifier is not available to the app or to AdMob, and you will see non-personalised ads. The game works exactly the same either way.</li>
+      <li>If you choose <strong>Allow</strong>, Google AdMob may use your device's advertising identifier (IDFA) to show personalised ads, and Google Analytics for Firebase may use it to measure which advertisement led you to install Faith Quest.</li>
+      <li>If you choose <strong>Ask App Not to Track</strong>, the advertising identifier is not available to the app, to AdMob or to Firebase, and you will see non-personalised ads. Analytics without that identifier is described in Section 4.5. The game works exactly the same either way.</li>
     </ul>
     <p>You can change your answer at any time in Settings &rarr; Privacy &amp; Security &rarr; Tracking.</p>
   </div>
@@ -422,7 +453,7 @@
   <!-- 12. How We Use Information -->
   <div class="section" id="how-we-use">
     <h2>12. How We Use Information</h2>
-    <p>Faith Quest does not collect personal information itself, so we do not use your personal information for any purpose. The game data stored on your device is used only to:</p>
+    <p>Faith Quest does not ask you for personal information. On iPhone and iPad, we use the analytics information described in Section 4.5 to improve the game and to measure our own advertising. The game data stored on your device is used only to:</p>
     <ul>
       <li>save and restore your progress, coins, streak and awards between sessions</li>
       <li>remember your settings (sound and music)</li>
@@ -436,10 +467,10 @@
   <div class="section" id="data-sharing">
     <h2>13. Data Sharing</h2>
     <p>We do <strong>not</strong> sell, rent or trade personal information, and we do not share it with anyone for their own marketing.</p>
-    <p>The only data that leaves your device goes directly from your device to Google (AdMob, the User Messaging Platform and, on Android, Google Play) and to Apple (on iPhone and iPad), as described in this policy. Google may share information with its advertising partners in accordance with its own policies and your consent choices.</p>
-    <p>We may disclose information if required to do so by law, but because we do not hold personal information about our users, we would normally have nothing to disclose.</p>
+    <p>The only data that leaves your device goes directly from your device to Google (AdMob, the User Messaging Platform, Google Analytics for Firebase on iPhone and iPad and, on Android, Google Play) and to Apple (on iPhone and iPad), as described in this policy. Google may share information with its advertising partners in accordance with its own policies and your consent choices.</p>
+    <p>On iPhone and iPad we may share analytics events with Google Ads to measure our own advertisements, as described in Section 4.5. We may disclose information if required to do so by law, but the reports available to us do not tell us who you are.</p>
     <div class="highlight">
-      We do not have access to the data collected by Google or Apple on your device. We cannot identify you, and we cannot retrieve or delete data that Google or Apple has collected independently.
+      We see analytics (Section 4.5) and advertising reports as statistics, and we cannot identify you from them. We cannot retrieve or delete data that Google or Apple has collected for their own services.
     </div>
   </div>
 
@@ -451,16 +482,16 @@
       <li>remains on your device for as long as the app is installed</li>
       <li>is permanently deleted when you uninstall Faith Quest</li>
       <li>can be cleared at any time on Android via <em>Settings &rarr; Apps &rarr; Faith Quest &rarr; Storage &rarr; Clear data</em>, and on iPhone or iPad by deleting the app</li>
-      <li>is never uploaded to any server of ours (we have no servers)</li>
+      <li>is never uploaded to any server of ours (we have no servers); some game events are sent to Google on iPhone and iPad, as described in Section 4.5</li>
     </ul>
-    <p>Because we have no accounts and hold no data about you, there is no account to delete. Data collected by Google is retained according to <a href="https://policies.google.com/technologies/retention" target="_blank">Google's retention policies</a>, and you can reset or delete your advertising identifier at any time as described in Section 6.2.</p>
+    <p>Because we have no accounts, there is no account to delete. Google Analytics keeps information about individual installations and events for up to 14 months (Section 4.5). Deleting the app stops all further collection. Because we cannot tell which records belong to you, we normally cannot find or delete the records of one person, but you can contact us and we will help where we can. Data collected by Google is retained according to <a href="https://policies.google.com/technologies/retention" target="_blank">Google's retention policies</a>, and you can reset or delete your advertising identifier at any time as described in Section 6.2.</p>
   </div>
 
   <!-- 15. Security -->
   <div class="section" id="security">
     <h2>15. Security</h2>
-    <p>Because Faith Quest does not collect personal information or send it to any server we operate, the risk of a data breach involving your personal information is minimal.</p>
-    <p>Game data stored on your device is protected by the operating system's app sandbox (on both Android and iOS), which prevents other apps from accessing it. The advertising services communicate using encrypted connections (HTTPS).</p>
+    <p>Because Faith Quest does not ask for your name or contact details and we do not operate any servers, the risk of a data breach involving your personal information is minimal.</p>
+    <p>Game data stored on your device is protected by the operating system's app sandbox (on both Android and iOS), which prevents other apps from accessing it. The advertising and analytics services communicate using encrypted connections (HTTPS).</p>
     <p>No method of electronic storage or transmission is 100% secure. We encourage you to keep your device's operating system up to date.</p>
   </div>
 
@@ -470,7 +501,7 @@
     <p>If you are located in the European Union, the European Economic Area, the United Kingdom or Switzerland, you have rights under the GDPR and equivalent laws.</p>
 
     <h3>16.1 Legal Basis for Processing</h3>
-    <p>Faith Quest does not process your personal data itself. Google AdMob processes personal data for personalised advertising on the basis of your <strong>consent</strong>, collected through the consent form described in Section 6.1, and for non-personalised advertising, ad measurement and fraud prevention on the basis of <strong>legitimate interests</strong> (or consent, where required).</p>
+    <p>Analytics and the measurement of our own advertising on iPhone and iPad (Section 4.5) are based on your <strong>consent</strong>, given in the consent form described in Section 6.1; without it, analytics does not start. Google AdMob processes personal data for personalised advertising on the basis of your <strong>consent</strong>, collected through the consent form described in Section 6.1, and for non-personalised advertising, ad measurement and fraud prevention on the basis of <strong>legitimate interests</strong> (or consent, where required).</p>
 
     <h3>16.2 Your Rights</h3>
     <ul>
@@ -482,7 +513,7 @@
       <li><strong>Right to Object:</strong> to object to processing, including for direct marketing.</li>
       <li><strong>Right to Withdraw Consent:</strong> at any time, using the Privacy settings button on the main menu or your device settings, without affecting earlier processing.</li>
     </ul>
-    <p>Because we do not collect or store personal data, most of these rights are exercised directly with Google, for example at <a href="https://myaccount.google.com" target="_blank">myaccount.google.com</a> or through <a href="https://policies.google.com/privacy" target="_blank">Google's privacy policy</a>. For any request relating to Faith Quest, contact us at <a href="mailto:gerald30.munyoro@gmail.com">gerald30.munyoro@gmail.com</a>. We will respond within <strong>30 days</strong>.</p>
+    <p>Because we do not keep personal data on servers of our own and cannot tell which analytics records belong to you, most of these rights are exercised directly with Google, for example at <a href="https://myaccount.google.com" target="_blank">myaccount.google.com</a> or through <a href="https://policies.google.com/privacy" target="_blank">Google's privacy policy</a>. For any request relating to Faith Quest, contact us at <a href="mailto:gerald30.munyoro@gmail.com">gerald30.munyoro@gmail.com</a>. We will respond within <strong>30 days</strong>.</p>
 
     <h3>16.3 Right to Lodge a Complaint</h3>
     <p>You have the right to lodge a complaint with your local data protection supervisory authority if you believe your rights have been violated.</p>
@@ -496,10 +527,10 @@
       <li><strong>Right to Know:</strong> to request information about the categories and specific pieces of personal information collected about you.</li>
       <li><strong>Right to Delete:</strong> to request deletion of personal information collected about you.</li>
       <li><strong>Right to Correct:</strong> to request correction of inaccurate personal information.</li>
-      <li><strong>Right to Opt Out of Sale, Sharing or Targeted Advertising:</strong> we do <strong>not</strong> sell personal information. Where Google's advertising may count as "sharing" for cross-context behavioural advertising or "targeted advertising", you can opt out using the consent form or the Privacy settings button on the main menu (where shown), the "Ask App Not to Track" option on iPhone and iPad, or your device's ad settings (Section 6.2).</li>
+      <li><strong>Right to Opt Out of Sale, Sharing or Targeted Advertising:</strong> we do <strong>not</strong> sell personal information. Where Google's advertising may count as "sharing" for cross-context behavioural advertising or "targeted advertising", you can opt out using the consent form or the Privacy settings button on the main menu (where shown), the "Ask App Not to Track" option on iPhone and iPad, or your device's ad settings (Section 6.2). These choices do not switch off the analytics described in Section 4.5; deleting the app does.</li>
       <li><strong>Right to Non-Discrimination:</strong> we will not treat you differently for exercising your rights.</li>
     </ul>
-    <p>In the past 12 months, the categories of personal information collected through the app (by Google AdMob, as described in Section 4.4) were: identifiers (advertising identifiers), internet or network activity (ad interactions), and approximate geolocation. We do not use or disclose sensitive personal information.</p>
+    <p>In the past 12 months, the categories of personal information collected through the app (by Google AdMob and, on iPhone and iPad, Google Analytics for Firebase, as described in Sections 4.4 and 4.5) were: identifiers (advertising, vendor and installation identifiers), internet or network activity (app use and ad interactions), and approximate geolocation. We do not use or disclose sensitive personal information.</p>
     <p>To submit a request, contact us at <a href="mailto:gerald30.munyoro@gmail.com">gerald30.munyoro@gmail.com</a>.</p>
   </div>
 
@@ -507,7 +538,7 @@
   <div class="section" id="other-regions">
     <h2>18. Your Rights - Other Countries (including South Africa)</h2>
     <p>If you live in <strong>South Africa</strong>, you have rights under the Protection of Personal Information Act (POPIA), including the right to know whether personal information about you is held, to request its correction or deletion, to object to its processing for direct marketing, and to lodge a complaint with the <strong>Information Regulator</strong> (<a href="https://inforegulator.org.za" target="_blank">inforegulator.org.za</a>).</p>
-    <p>Users in other countries, such as Brazil (LGPD), Canada (PIPEDA) and elsewhere, may have similar rights under their local laws. Because Faith Quest does not hold personal information about you, these requests are usually handled by Google; you are welcome to contact us at <a href="mailto:gerald30.munyoro@gmail.com">gerald30.munyoro@gmail.com</a> and we will help where we can.</p>
+    <p>Users in other countries, such as Brazil (LGPD), Canada (PIPEDA) and elsewhere, may have similar rights under their local laws. Because we have no accounts and cannot tell which records belong to you, these requests are usually handled by Google; you are welcome to contact us at <a href="mailto:gerald30.munyoro@gmail.com">gerald30.munyoro@gmail.com</a> and we will help where we can.</p>
   </div>
 
   <!-- 19. International -->
@@ -527,7 +558,7 @@
   <div class="section" id="children">
     <h2>20. Children's Privacy</h2>
     <p>Faith Quest is a general-audience game and is <strong>not directed at children under 13</strong>. We do not knowingly collect personal information from children under 13 (or the equivalent minimum age in your country).</p>
-    <p>In line with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> in the United States and similar laws elsewhere, the app itself collects no personal information from anyone, and all ads are restricted to content suitable for a general audience. Google's policies do not allow personalised ads to be shown to users known to be under the age of consent in their country.</p>
+    <p>In line with the <strong>Children's Online Privacy Protection Act (COPPA)</strong> in the United States and similar laws elsewhere, the app does not ask anyone for personal information, and all ads are restricted to content suitable for a general audience. Google's policies do not allow personalised ads to be shown to users known to be under the age of consent in their country.</p>
     <p>If you are a parent or guardian and believe that your child has provided personal information through Faith Quest, please contact us at <a href="mailto:gerald30.munyoro@gmail.com">gerald30.munyoro@gmail.com</a> and we will help to have it deleted. Parents can also limit ad personalisation and tracking using the device settings in Sections 6.2 and 7.</p>
   </div>
 
@@ -542,7 +573,7 @@
     </ul>
     <p>We encourage you to review this Privacy Policy periodically. Your continued use of Faith Quest after changes are posted means you accept the updated policy.</p>
     <div class="highlight">
-      This version of the Privacy Policy was last updated on <strong>December 16, 2026</strong>. It adds the iPhone and iPad version of Faith Quest, and describes the consent form, rewarded video ads, reminder notifications, sharing and the "Remove Ads" purchase on Android.
+      This version of the Privacy Policy was last updated on <strong>December 27, 2026</strong>. It adds Google Analytics for Firebase in the iPhone and iPad version, from version 2.1.5 (Section 4.5).
     </div>
   </div>
 
@@ -560,7 +591,7 @@
 
   <div class="footer">
     <p>&copy; 2026 Faith Quest. All rights reserved.</p>
-    <p style="margin-top:6px;">This privacy policy was last updated on December 16, 2026.</p>
+    <p style="margin-top:6px;">This privacy policy was last updated on December 27, 2026.</p>
   </div>
 
 </div>
